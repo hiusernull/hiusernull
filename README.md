@@ -1,25 +1,12 @@
-<!-- Logo / banner goes here once the designs are ready -->
+![inilvinilra — Daghlar Mammadov](./inilvinilra.png)
 
-# Daghlar Mammadov
+I'm **Daghlar Mammadov**, a security engineer building open-source software at [Fecai Labs](https://github.com/fecailabs). My work ranges from the operating system and browser I want to use every day to tools for security teams.
 
-`@hiusernull` · [null.xyz](https://null.xyz)
+### Selected projects
 
-Security engineer building an open-source security ecosystem — offensive and defensive, from the operating system up.
+- **[Igris](https://github.com/hiusernull/igris)** — Seven graphical desktop layouts and a keyboard-only workspace for Sway on Arch Linux. Built with Rust and Quickshell.
+- **Satuk OS** — A Linux distribution for security work and everyday use. [Signed packages](https://github.com/hiusernull/satukos-packages)
+- **Afaq Browser** — A privacy-focused browser in development.
+- **Nocknock** — A cross-platform project for authorized red teams, currently in development.
 
-## Projects
-
-**[Fecai Labs](https://github.com/fecailabs)** — An open-source offensive and defensive security ecosystem: a distribution, a browser, a toolkit and platforms, heading toward 2,000 tools.
-
-**Satuk OS** — An open-source security operating system, built for offensive work and everyday use. *(in development)*
-
-**Afaq Browser** — A privacy-first, security-focused browser, built to be the daily front door of the ecosystem. *(in development)*
-
-**Nocknock** — A modular, cross-platform command-and-control platform for authorised red-team operations. *(in development)*
-
-**[igris](https://github.com/hiusernull/igris)** — Lightweight Sway dotfiles: seven graphical desktops and a terminal workspace, built with Rust and Quickshell.
-
-*More soon.*
-
----
-
-For authorised security use only.
+[null.xyz](https://null.xyz) · [Fecai Labs](https://github.com/fecailabs)
