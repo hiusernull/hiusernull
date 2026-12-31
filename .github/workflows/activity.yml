@@ -1,0 +1,32 @@
+name: Profil takvimini güncelle
+on:
+  schedule:
+    - cron: '17 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/main' && github.repository == 'hiusernull/hiusernull'
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Katkıları getir ve takvimi çiz
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Yalnızca değişen takvimi ve README bölümünü kaydet
+        run: |
+          git add -- README.md assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'GitHub katkı takvimini güncelle'
+          git push origin HEAD:main
